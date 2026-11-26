@@ -717,6 +717,26 @@ body.view .review .body-text.-prose.-hero {
   fill: var(--accent-gold) !important;
 }
 
+.rating.-tiny,
+span.rating.-tiny {
+  filter: sepia(1) saturate(4.2) hue-rotate(-5deg) brightness(0.95) !important;
+}
+
+#diary-table .rateit-selected,
+.diary-entry-row .rateit-selected {
+  filter: sepia(1) saturate(2.1) hue-rotate(6deg) brightness(0.95) !important;
+}
+
+table.diary-table thead th,
+#diary-table thead th,
+table.diary-table td.td-actions,
+table.diary-table td.col-actions,
+#diary-table td:last-child,
+.diary-entry-row td:last-child {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-card) !important;
+}
+
 .glyph.-like,
 .glyph.inline-liked {
   color: var(--accent-crimson) !important;
